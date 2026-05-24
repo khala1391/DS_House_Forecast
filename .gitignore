@@ -1,0 +1,40 @@
+# ===== R =====
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# ===== Quarto render outputs =====
+*_files/
+*.html
+.quarto/
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== Claude =====
+.claude/
+
+# ===== Temp / Archive =====
+archive/
+temp/
+*.tmp
+
+# ===== Markdown (README.md is the only tracked .md) =====
+*.md
+!/README.md
+
+# ===== Data files (not tracked — place in data/) =====
+*.csv
+*.tsv
+*.xlsx
+*.xls
+
+# ===== Images / binaries =====
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.zip
